@@ -1,0 +1,14 @@
+{
+  "generated": "2026-12-03",
+  "source": "https://tookhat.ir",
+  "counts": {
+    "stations": 149,
+    "lines": 7,
+    "wagon_guide": 0
+  },
+  "licenses": {
+    "stations.json": "ODbL-1.0",
+    "lines.json": "ODbL-1.0",
+    "wagon-guide.json": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "abdol-abad",
+    "name_fa": "عبدل آباد",
+    "lat": 35.63814,
+    "lon": 51.36016,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "aghdasiyeh",
+    "name_fa": "اقدسیه",
+    "lat": 35.80036,
+    "lon": 51.48378,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "ahang",
+    "name_fa": "آهنگ",
+    "lat": 35.66953,
+    "lon": 51.47383,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "aliabad",
+    "name_fa": "علی‌آباد",
+    "lat": 35.62976,
+    "lon": 51.41611,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "allameh-jafari",
+    "name_fa": "علامه جعفری",
+    "lat": 35.73072,
+    "lon": 51.30725,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "amirkabir",
+    "name_fa": "امیرکبیر",
+    "lat": 35.68248,
+    "lon": 51.44702,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "atmosphere",
+    "name_fa": "اتمسفر",
+    "lat": 35.76653,
+    "lon": 51.04657,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "ayatollah-kashani",
+    "name_fa": "آیت‌الله کاشانی",
+    "lat": 35.74101,
+    "lon": 51.3026,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "ayatollah-taleghani",
+    "name_fa": "آیت‌الله طالقانی",
+    "lat": 35.70745,
+    "lon": 51.4255,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "azadegan",
+    "name_fa": "آزادگان",
+    "lat": 35.62733,
+    "lon": 51.33549,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "bahar-shiraz-khanevadeh-hospital",
+    "name_fa": "بهار شیراز (بیمارستان خانواده)",
+    "lat": 35.7122,
+    "lon": 51.4325,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "baharistan",
+    "name_fa": "بهارستان",
+    "lat": 35.69191,
+    "lon": 51.43276,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "basij",
+    "name_fa": "بسیج",
+    "lat": 35.66675,
+    "lon": 51.49086,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "be-sat",
+    "name_fa": "بعثت",
+    "lat": 35.64473,
+    "lon": 51.44427,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "beryanak",
+    "name_fa": "بریانک",
+    "lat": 35.67319,
+    "lon": 51.3808,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "bimeh",
+    "name_fa": "بیمه",
+    "lat": 35.69963,
+    "lon": 51.3202,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "boostan-e-goftegou",
+    "name_fa": "بوستان گفتگو",
+    "lat": 35.73256,
+    "lon": 51.3826,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "bustan-e-laleh",
+    "name_fa": "بوستان لاله",
+    "lat": 35.70817,
+    "lon": 51.39085,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "chehel-tan-e-doulab",
+    "name_fa": "چهل تن دولاب",
+    "lat": 35.66794,
+    "lon": 51.46257,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "cheshmeh-ali",
+    "name_fa": "چشمه علی",
+    "lat": 35.6099,
+    "lon": 51.455,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": false,
+    "amenities_fa": []
+  },
+  {
+    "id": "chitgar",
+    "name_fa": "چیتگر",
+    "lat": 35.71705,
+    "lon": 51.24384,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "daneshgah-e-elm-o-san-at",
+    "name_fa": "دانشگاه علم و صنعت",
+    "lat": 35.73461,
+    "lon": 51.50502,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "daneshgah-e-imam-ali",
+    "name_fa": "دانشگاه امام علی",
+    "lat": 35.68723,
+    "lon": 51.39942,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "daneshgah-e-sharif",
+    "name_fa": "دانشگاه شریف",
+    "lat": 35.7058,
+    "lon": 51.35363,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "daneshgah-e-tarbiat-modarres",
+    "name_fa": "دانشگاه تربیت مدرس",
+    "lat": 35.72414,
+    "lon": 51.3813,
+    "lines": [
+      "metro-6",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "darvazeh-dolat",
+    "name_fa": "دروازه دولت",
+    "lat": 35.70178,
+    "lon": 51.42575,
+    "lines": [
+      "metro-1",
+      "metro-4"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه",
+      "وای‌فای رایگان"
+    ]
+  },
+  {
+    "id": "darvazeh-shemiran",
+    "name_fa": "دروازه شمیران",
+    "lat": 35.69909,
+    "lon": 51.4377,
+    "lines": [
+      "metro-2",
+      "metro-4"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "doctor-habibollah",
+    "name_fa": "دکتر حبیب‌الله",
+    "lat": 35.70069,
+    "lon": 51.35604,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "doctor-shariati",
+    "name_fa": "دکتر شریعتی",
+    "lat": 35.76268,
+    "lon": 51.44424,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "ebn-e-babviyeh",
+    "name_fa": "ابن بابویه",
+    "lat": 35.6037,
+    "lon": 51.4463,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": false,
+    "amenities_fa": []
+  },
+  {
+    "id": "ebn-e-sina",
+    "name_fa": "ابن سینا",
+    "lat": 35.69064,
+    "lon": 51.45654,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "emam-khomeini-airport",
+    "name_fa": "فرودگاه امام خمینی",
+    "lat": 35.40684,
+    "lon": 51.15423,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "eram-e-sabz",
+    "name_fa": "ارم سبز",
+    "lat": 35.7178,
+    "lon": 51.30179,
+    "lines": [
+      "metro-4",
+      "metro-5"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "fadak",
+    "name_fa": "فدک",
+    "lat": 35.72654,
+    "lon": 51.4758,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "farhangsara",
+    "name_fa": "فرهنگسرا",
+    "lat": 35.73001,
+    "lon": 51.54689,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "ferdowsi",
+    "name_fa": "فردوسی",
+    "lat": 35.70134,
+    "lon": 51.41851,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "garmdareh",
+    "name_fa": "گرم‌دره",
+    "lat": 35.75104,
+    "lon": 51.08178,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "gheytariyeh",
+    "name_fa": "قیطریه",
+    "lat": 35.79304,
+    "lon": 51.43501,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "golshahr",
+    "name_fa": "گلشهر",
+    "lat": 35.82488,
+    "lon": 50.93306,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "haram-e-hazrat-e-abdol-azim",
+    "name_fa": "حرم حضرت عبدالعظیم",
+    "lat": 35.5916,
+    "lon": 51.4391,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": false,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "hasan-abad",
+    "name_fa": "حسن آباد",
+    "lat": 35.68641,
+    "lon": 51.41012,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "helal-ahmar",
+    "name_fa": "هلال احمر",
+    "lat": 35.66801,
+    "lon": 51.38759,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "holy-shrine-of-imam-khomeini",
+    "name_fa": "حرم مطهر امام خمینی",
+    "lat": 35.54518,
+    "lon": 51.37319,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "hossein-abad",
+    "name_fa": "حسین‌آباد",
+    "lat": 35.77886,
+    "lon": 51.47877,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "imam-hossein",
+    "name_fa": "امام حسین",
+    "lat": 35.70222,
+    "lon": 51.44572,
+    "lines": [
+      "metro-2",
+      "metro-6"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "imam-khomeini",
+    "name_fa": "امام خمینی",
+    "lat": 35.68552,
+    "lon": 51.41989,
+    "lines": [
+      "metro-1",
+      "metro-2"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه",
+      "وای‌فای رایگان"
+    ]
+  },
+  {
+    "id": "iran-khodro",
+    "name_fa": "ایران‌خودرو",
+    "lat": 35.72561,
+    "lon": 51.19681,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "janbazan",
+    "name_fa": "جانبازان",
+    "lat": 35.73342,
+    "lon": 51.4846,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "javadiyeh",
+    "name_fa": "جوادیه",
+    "lat": 35.65912,
+    "lon": 51.38814,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "javanmard-e-ghassab",
+    "name_fa": "جوانمرد قصاب",
+    "lat": 35.60993,
+    "lon": 51.41952,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "kahrizak",
+    "name_fa": "کهریزک",
+    "lat": 35.52156,
+    "lon": 51.36925,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "karagar",
+    "name_fa": "کارگر",
+    "lat": 35.71493,
+    "lon": 51.38958,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "karaj",
+    "name_fa": "کرج",
+    "lat": 35.78701,
+    "lon": 51.0027,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "khajeh-abdollah-e-ansari",
+    "name_fa": "خواجه عبدالله انصاری",
+    "lat": 35.74343,
+    "lon": 51.46347,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "khayyam",
+    "name_fa": "خیام",
+    "lat": 35.6732,
+    "lon": 51.4169,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "kiyan-shahr",
+    "name_fa": "کیان شهر",
+    "lat": 35.63285,
+    "lon": 51.4486,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "komeyl",
+    "name_fa": "کمیل",
+    "lat": 35.6805,
+    "lon": 51.37983,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "kouhsar",
+    "name_fa": "کوهسار",
+    "lat": 35.77081,
+    "lon": 51.27915,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "mahdiyeh",
+    "name_fa": "مهدیه",
+    "lat": 35.66707,
+    "lon": 51.39929,
+    "lines": [
+      "metro-3",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "maryam-e-moghaddas",
+    "name_fa": "مریم مقدس (س)",
+    "lat": 35.71543,
+    "lon": 51.41454,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "marzdaran",
+    "name_fa": "مرزداران",
+    "lat": 35.73456,
+    "lon": 51.35946,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "mehrabad-airport-terminal-1-2",
+    "name_fa": "پایانه ۱ و ۲ فرودگاه مهرآباد",
+    "lat": 35.69582,
+    "lon": 51.32413,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "mehrabad-airport-terminal-4-6",
+    "name_fa": "پایانه ۴ و ۶ فرودگاه مهرآباد",
+    "lat": 35.68865,
+    "lon": 51.33112,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "mellat",
+    "name_fa": "ملت",
+    "lat": 35.68848,
+    "lon": 51.42682,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-azadi",
+    "name_fa": "میدان آزادی",
+    "lat": 35.70116,
+    "lon": 51.33333,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-enghelab-e-eslami",
+    "name_fa": "میدان انقلاب اسلامی",
+    "lat": 35.70119,
+    "lon": 51.38998,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "meydan-e-giyam",
+    "name_fa": "میدان قیام",
+    "lat": 35.67001,
+    "lon": 51.43732,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "meydan-e-hazrat-e-abdol-azim",
+    "name_fa": "میدان حضرت عبدالعظیم",
+    "lat": 35.5935,
+    "lon": 51.4406,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": false,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-hazrat-vali-asr",
+    "name_fa": "میدان حضرت ولیعصر",
+    "lat": 35.71203,
+    "lon": 51.40787,
+    "lines": [
+      "metro-3",
+      "metro-6"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "meydan-e-heravi",
+    "name_fa": "میدان هروی",
+    "lat": 35.77186,
+    "lon": 51.47339,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-horr",
+    "name_fa": "میدان حر",
+    "lat": 35.69096,
+    "lon": 51.38845,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "meydan-e-jahad",
+    "name_fa": "میدان جهاد",
+    "lat": 35.7206,
+    "lon": 51.40821,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-ketab",
+    "name_fa": "میدان کتاب",
+    "lat": 35.77731,
+    "lon": 51.35549,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "meydan-e-khorasan",
+    "name_fa": "میدان خراسان",
+    "lat": 35.66414,
+    "lon": 51.44515,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "meydan-e-mohammadiyeh",
+    "name_fa": "میدان محمدیه",
+    "lat": 35.66823,
+    "lon": 51.41601,
+    "lines": [
+      "metro-1",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "meydan-e-san-at",
+    "name_fa": "میدان صنعت",
+    "lat": 35.75447,
+    "lon": 51.3674,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "meydan-e-shohada",
+    "name_fa": "میدان شهدا",
+    "lat": 35.69047,
+    "lon": 51.44757,
+    "lines": [
+      "metro-4",
+      "metro-6"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "milad-tower",
+    "name_fa": "برج میلاد",
+    "lat": 35.74771,
+    "lon": 51.37831,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "mirdamad",
+    "name_fa": "میرداماد",
+    "lat": 35.75983,
+    "lon": 51.43382,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "mirza-ye-shirazi",
+    "name_fa": "میرزا شیرازی",
+    "lat": 35.7281,
+    "lon": 51.41744,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "modafean-e-salamat",
+    "name_fa": "مدافعان سلامت",
+    "lat": 35.70668,
+    "lon": 51.37734,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "mohammadshahr",
+    "name_fa": "محمدشهر",
+    "lat": 35.80209,
+    "lon": 50.96482,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "moniriyeh",
+    "name_fa": "منیریه",
+    "lat": 35.68108,
+    "lon": 51.40159,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "mosalla-ye-imam-khomeini",
+    "name_fa": "مصلی امام خمینی",
+    "lat": 35.74046,
+    "lon": 51.4271,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "mowlavi",
+    "name_fa": "مولوی",
+    "lat": 35.66818,
+    "lon": 51.41601,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "nabard",
+    "name_fa": "نبرد",
+    "lat": 35.6916,
+    "lon": 51.47746,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز"
+    ]
+  },
+  {
+    "id": "namayeshgah-e-shahr-e-aftab",
+    "name_fa": "نمایشگاه شهر آفتاب",
+    "lat": 35.53987,
+    "lon": 51.34915,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "nemat-abad",
+    "name_fa": "نعمت آباد",
+    "lat": 35.6339,
+    "lon": 51.34708,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "nirou-havaei",
+    "name_fa": "نیروهوایی",
+    "lat": 35.69294,
+    "lon": 51.48825,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "nobonyad",
+    "name_fa": "نوبنیاد",
+    "lat": 35.79072,
+    "lon": 51.47868,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "ostad-mo-in",
+    "name_fa": "استاد معین",
+    "lat": 35.70012,
+    "lon": 51.34461,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "palayeshgah",
+    "name_fa": "پالایشگاه",
+    "lat": 35.55974,
+    "lon": 51.39948,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "خودپرداز",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "panzdah-e-khordad",
+    "name_fa": "پانزده خرداد",
+    "lat": 35.678,
+    "lon": 51.41753,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "payaneh-jonoub-jonoub-terminal",
+    "name_fa": "پایانه جنوبی",
+    "lat": 35.65076,
+    "lon": 51.41664,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "piroozi",
+    "name_fa": "پیروزی",
+    "lat": 35.69101,
+    "lon": 51.46792,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "qa-em",
+    "name_fa": "قائم",
+    "lat": 35.79877,
+    "lon": 51.52099,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "qolhak",
+    "name_fa": "قلهک",
+    "lat": 35.7728,
+    "lon": 51.43795,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "rahahan",
+    "name_fa": "راه آهن",
+    "lat": 35.65866,
+    "lon": 51.39834,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "roudaki",
+    "name_fa": "رودکی",
+    "lat": 35.68762,
+    "lon": 51.37909,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "sa-adi",
+    "name_fa": "سعدی",
+    "lat": 35.69333,
+    "lon": 51.42454,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "sabalan",
+    "name_fa": "سبلان",
+    "lat": 35.71821,
+    "lon": 51.46466,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "sarbaz",
+    "name_fa": "سرباز",
+    "lat": 35.70896,
+    "lon": 51.44282,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "sarsabz",
+    "name_fa": "سرسبز",
+    "lat": 35.73532,
+    "lon": 51.49491,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shademan",
+    "name_fa": "شادمان",
+    "lat": 35.70067,
+    "lon": 51.36351,
+    "lines": [
+      "metro-2",
+      "metro-4"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahed-baghershahr",
+    "name_fa": "شاهد - باقرشهر",
+    "lat": 35.54699,
+    "lon": 51.38258,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-ashrafi-esfahani",
+    "name_fa": "شهید اشرفی اصفهانی",
+    "lat": 35.736,
+    "lon": 51.33176,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "shahid-bagheri",
+    "name_fa": "شهید باقری",
+    "lat": 35.73311,
+    "lon": 51.51641,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-beheshti",
+    "name_fa": "شهید بهشتی",
+    "lat": 35.73097,
+    "lon": 51.42707,
+    "lines": [
+      "metro-1",
+      "metro-3"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه",
+      "وای‌فای رایگان"
+    ]
+  },
+  {
+    "id": "shahid-bokharaei",
+    "name_fa": "شهید بخارایی",
+    "lat": 35.64066,
+    "lon": 51.41494,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-dadman",
+    "name_fa": "شهید دادمان",
+    "lat": 35.76705,
+    "lon": 51.36613,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "shahid-ghodousi",
+    "name_fa": "شهید قدوسی",
+    "lat": 35.73145,
+    "lon": 51.44438,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-haghani",
+    "name_fa": "شهید حقانی",
+    "lat": 35.75628,
+    "lon": 51.42662,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-hemmat",
+    "name_fa": "شهید همت",
+    "lat": 35.74805,
+    "lon": 51.42599,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-kolahdooz",
+    "name_fa": "شهید کلاهدوز",
+    "lat": 35.69826,
+    "lon": 51.49986,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahid-madani",
+    "name_fa": "شهید مدنی",
+    "lat": 35.70921,
+    "lon": 51.45337,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahid-mahallati",
+    "name_fa": "شهید محلاتی",
+    "lat": 35.79791,
+    "lon": 51.50817,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-mofattah",
+    "name_fa": "شهید مفتح",
+    "lat": 35.72458,
+    "lon": 51.42784,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-navab-e-safavi",
+    "name_fa": "شهید نواب صفوی",
+    "lat": 35.69446,
+    "lon": 51.37923,
+    "lines": [
+      "metro-2",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahid-rezaei",
+    "name_fa": "شهید رضایی",
+    "lat": 35.65238,
+    "lon": 51.44472,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-sadr",
+    "name_fa": "شهید صدر",
+    "lat": 35.78517,
+    "lon": 51.43584,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahid-sattari",
+    "name_fa": "شهید ستاری",
+    "lat": 35.73688,
+    "lon": 51.31995,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-sayyad-shirazi",
+    "name_fa": "شهید صیاد شیرازی",
+    "lat": 35.73536,
+    "lon": 51.45843,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-sepahbod-qasem-soleimani",
+    "name_fa": "شهید سپهبد قاسم سلیمانی",
+    "lat": 35.959,
+    "lon": 50.71912,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": false,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahid-zeynoddin",
+    "name_fa": "شهید زین‌الدین",
+    "lat": 35.76052,
+    "lon": 51.46549,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahr-e-parand",
+    "name_fa": "شهر پرند",
+    "lat": 35.46441,
+    "lon": 50.97668,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahr-e-rey",
+    "name_fa": "شهر ری",
+    "lat": 35.59473,
+    "lon": 51.42233,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shahr-e-ziba",
+    "name_fa": "شهر زیبا",
+    "lat": 35.74568,
+    "lon": 51.29469,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shahrak-e-azmayesh",
+    "name_fa": "شهرک آزمایش",
+    "lat": 35.73162,
+    "lon": 51.37134,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahrak-e-ekbatan",
+    "name_fa": "شهرک اکباتان",
+    "lat": 35.70543,
+    "lon": 51.30765,
+    "lines": [
+      "metro-4"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahrak-e-shariaty",
+    "name_fa": "شهرک شریعتی",
+    "lat": 35.64434,
+    "lon": 51.36928,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shahran",
+    "name_fa": "شهران",
+    "lat": 35.75395,
+    "lon": 51.28814,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "shohada-ye-dowlat-abad",
+    "name_fa": "شهدای دولت‌آباد",
+    "lat": 35.6189,
+    "lon": 51.46461,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "shohada-ye-haftom-e-tir",
+    "name_fa": "شهدای هفتم تیر",
+    "lat": 35.71532,
+    "lon": 51.42627,
+    "lines": [
+      "metro-1",
+      "metro-6"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "shohada-ye-hefdah-e-shahrivar",
+    "name_fa": "شهدای هفده شهریور",
+    "lat": 35.66838,
+    "lon": 51.44542,
+    "lines": [
+      "metro-6",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shohada-ye-kan",
+    "name_fa": "شهدای کن",
+    "lat": 35.7635,
+    "lon": 51.28346,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "shoush",
+    "name_fa": "شوش",
+    "lat": 35.65742,
+    "lon": 51.41413,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "sohrevardi",
+    "name_fa": "سهروردی",
+    "lat": 35.73106,
+    "lon": 51.43698,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "tajrish",
+    "name_fa": "تجریش",
+    "lat": 35.80465,
+    "lon": 51.43349,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "tarasht",
+    "name_fa": "طرشت",
+    "lat": 35.71617,
+    "lon": 51.34344,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "teatr-e-shahr",
+    "name_fa": "تئاتر شهر",
+    "lat": 35.70116,
+    "lon": 51.40534,
+    "lines": [
+      "metro-3",
+      "metro-4"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "خودپرداز",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "tehran-sadeghiyeh",
+    "name_fa": "تهران (صادقیه)",
+    "lat": 35.71758,
+    "lon": 51.33096,
+    "lines": [
+      "metro-2",
+      "metro-5"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور",
+      "دستشویی",
+      "نمازخانه"
+    ]
+  },
+  {
+    "id": "tehranpars",
+    "name_fa": "تهرانپارس",
+    "lat": 35.73103,
+    "lon": 51.53175,
+    "lines": [
+      "metro-2"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "towhid",
+    "name_fa": "توحید",
+    "lat": 35.70085,
+    "lon": 51.37856,
+    "lines": [
+      "metro-4",
+      "metro-7"
+    ],
+    "interchange": true,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "vardavard",
+    "name_fa": "وردآورد",
+    "lat": 35.74436,
+    "lon": 51.15103,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "دستشویی"
+    ]
+  },
+  {
+    "id": "varzeshgah-e-azadi",
+    "name_fa": "ورزشگاه آزادی",
+    "lat": 35.71724,
+    "lon": 51.28403,
+    "lines": [
+      "metro-5"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": [
+      "آسانسور"
+    ]
+  },
+  {
+    "id": "varzeshgah-e-takhti",
+    "name_fa": "ورزشگاه تختی",
+    "lat": 35.67083,
+    "lon": 51.50835,
+    "lines": [
+      "metro-7"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "vavan",
+    "name_fa": "واوان",
+    "lat": 35.51451,
+    "lon": 51.30011,
+    "lines": [
+      "metro-1"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "yadegar-e-imam",
+    "name_fa": "یادگار امام",
+    "lat": 35.73499,
+    "lon": 51.34616,
+    "lines": [
+      "metro-6"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  },
+  {
+    "id": "zamzam",
+    "name_fa": "زمزم",
+    "lat": 35.65259,
+    "lon": 51.3733,
+    "lines": [
+      "metro-3"
+    ],
+    "interchange": false,
+    "active": true,
+    "amenities_fa": []
+  }
+]

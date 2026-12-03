@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "metro-1",
+    "name_fa": "خط ۱",
+    "color": "#E0001F",
+    "stations": [
+      "shahr-e-parand",
+      "emam-khomeini-airport",
+      "vavan",
+      "namayeshgah-e-shahr-e-aftab",
+      "shahed-baghershahr",
+      "palayeshgah",
+      "shahr-e-rey",
+      "javanmard-e-ghassab",
+      "aliabad",
+      "shahid-bokharaei",
+      "payaneh-jonoub-jonoub-terminal",
+      "shoush",
+      "meydan-e-mohammadiyeh",
+      "khayyam",
+      "panzdah-e-khordad",
+      "imam-khomeini",
+      "sa-adi",
+      "darvazeh-dolat",
+      "ayatollah-taleghani",
+      "shohada-ye-haftom-e-tir",
+      "shahid-mofattah",
+      "shahid-beheshti",
+      "mosalla-ye-imam-khomeini",
+      "shahid-hemmat",
+      "shahid-haghani",
+      "mirdamad",
+      "doctor-shariati",
+      "qolhak",
+      "shahid-sadr",
+      "gheytariyeh",
+      "tajrish"
+    ],
+    "branch_stations": [
+      "holy-shrine-of-imam-khomeini",
+      "kahrizak"
+    ],
+    "segments": [
+      {
+        "from": "aliabad",
+        "to": "javanmard-e-ghassab",
+        "km": 3.7
+      },
+      {
+        "from": "aliabad",
+        "to": "shahid-bokharaei",
+        "km": 2.5
+      },
+      {
+        "from": "ayatollah-taleghani",
+        "to": "darvazeh-dolat",
+        "km": 1.8
+      },
+      {
+        "from": "ayatollah-taleghani",
+        "to": "shohada-ye-haftom-e-tir",
+        "km": 2.1
+      },
+      {
+        "from": "darvazeh-dolat",
+        "to": "sa-adi",
+        "km": 2.2
+      },
+      {
+        "from": "doctor-shariati",
+        "to": "mirdamad",
+        "km": 2.3
+      },
+      {
+        "from": "doctor-shariati",
+        "to": "qolhak",
+        "km": 2.6
+      },
+      {
+        "from": "emam-khomeini-airport",
+        "to": "shahr-e-parand",
+        "km": 21.5
+      },
+      {
+        "from": "emam-khomeini-airport",
+        "to": "vavan",
+        "km": 22.1
+      },
+      {
+        "from": "gheytariyeh",
+        "to": "shahid-sadr",
+        "km": 2.1
+      },
+      {
+        "from": "gheytariyeh",
+        "to": "tajrish",
+        "km": 2.6
+      },
+      {
+        "from": "holy-shrine-of-imam-khomeini",
+        "to": "kahrizak",
+        "km": 4.2
+      },
+      {
+        "from": "holy-shrine-of-imam-khomeini",
+        "to": "shahed-baghershahr",
+        "km": 2.1
+      },
+      {
+        "from": "imam-khomeini",
+        "to": "panzdah-e-khordad",
+        "km": 2.1
+      },
+      {
+        "from": "imam-khomeini",
+        "to": "sa-adi",
+        "km": 2.2
+      },
+      {
+        "from": "javanmard-e-ghassab",
+        "to": "shahr-e-rey",
+        "km": 3.1
+      },
+      {
+        "from": "khayyam",
+        "to": "meydan-e-mohammadiyeh",
+        "km": 1.7
+      },
+      {
+        "from": "khayyam",
+        "to": "panzdah-e-khordad",
+        "km": 1.7
+      },
+      {
+        "from": "meydan-e-mohammadiyeh",
+        "to": "shoush",
+        "km": 2.5
+      },
+      {
+        "from": "mirdamad",
+        "to": "shahid-haghani",
+        "km": 2
+      },
+      {
+        "from": "mosalla-ye-imam-khomeini",
+        "to": "shahid-beheshti",
+        "km": 2.3
+      },
+      {
+        "from": "mosalla-ye-imam-khomeini",
+        "to": "shahid-hemmat",
+        "km": 2.1
+      },
+      {
+        "from": "namayeshgah-e-shahr-e-aftab",
+        "to": "shahed-baghershahr",
+        "km": 4.8
+      },
+      {
+        "from": "namayeshgah-e-shahr-e-aftab",
+        "to": "vavan",
+        "km": 7.3
+      },
+      {
+        "from": "palayeshgah",
+        "to": "shahed-baghershahr",
+        "km": 3.6
+      },
+      {
+        "from": "palayeshgah",
+        "to": "shahr-e-rey",
+        "km": 6.3
+      },
+      {
+        "from": "payaneh-jonoub-jonoub-terminal",
+        "to": "shahid-bokharaei",
+        "km": 2.4
+      },
+      {
+        "from": "payaneh-jonoub-jonoub-terminal",
+        "to": "shoush",
+        "km": 2
+      },
+      {
+        "from": "qolhak",
+        "to": "shahid-sadr",
+        "km": 2.7
+      },
+      {
+        "from": "shahid-beheshti",
+        "to": "shahid-mofattah",
+        "km": 1.9
+      },
+      {
+        "from": "shahid-haghani",
+        "to": "shahid-hemmat",
+        "km": 2.2
+      },
+      {
+        "from": "shahid-mofattah",
+        "to": "shohada-ye-haftom-e-tir",
+        "km": 2.3
+      }
+    ]
+  },
+  {
+    "id": "metro-2",
+    "name_fa": "خط ۲",
+    "color": "#2F4389",
+    "stations": [
+      "farhangsara",
+      "tehranpars",
+      "shahid-bagheri",
+      "daneshgah-e-elm-o-san-at",
+      "sarsabz",
+      "janbazan",
+      "fadak",
+      "sabalan",
+      "shahid-madani",
+      "imam-hossein",
+      "darvazeh-shemiran",
+      "baharistan",
+      "mellat",
+      "imam-khomeini",
+      "hasan-abad",
+      "daneshgah-e-imam-ali",
+      "meydan-e-horr",
+      "shahid-navab-e-safavi",
+      "shademan",
+      "daneshgah-e-sharif",
+      "tarasht",
+      "tehran-sadeghiyeh"
+    ],
+    "branch_stations": [],
+    "segments": [
+      {
+        "from": "baharistan",
+        "to": "darvazeh-shemiran",
+        "km": 2.2
+      },
+      {
+        "from": "baharistan",
+        "to": "mellat",
+        "km": 1.9
+      },
+      {
+        "from": "daneshgah-e-elm-o-san-at",
+        "to": "sarsabz",
+        "km": 2.2
+      },
+      {
+        "from": "daneshgah-e-elm-o-san-at",
+        "to": "shahid-bagheri",
+        "km": 2.3
+      },
+      {
+        "from": "daneshgah-e-imam-ali",
+        "to": "hasan-abad",
+        "km": 2.2
+      },
+      {
+        "from": "daneshgah-e-imam-ali",
+        "to": "meydan-e-horr",
+        "km": 2.4
+      },
+      {
+        "from": "daneshgah-e-sharif",
+        "to": "shademan",
+        "km": 2.3
+      },
+      {
+        "from": "daneshgah-e-sharif",
+        "to": "tarasht",
+        "km": 2.8
+      },
+      {
+        "from": "darvazeh-shemiran",
+        "to": "imam-hossein",
+        "km": 2
+      },
+      {
+        "from": "fadak",
+        "to": "janbazan",
+        "km": 2.4
+      },
+      {
+        "from": "fadak",
+        "to": "sabalan",
+        "km": 2.7
+      },
+      {
+        "from": "farhangsara",
+        "to": "tehranpars",
+        "km": 2.7
+      },
+      {
+        "from": "hasan-abad",
+        "to": "imam-khomeini",
+        "km": 2.1
+      },
+      {
+        "from": "imam-hossein",
+        "to": "shahid-madani",
+        "km": 2.3
+      },
+      {
+        "from": "imam-khomeini",
+        "to": "mellat",
+        "km": 1.9
+      },
+      {
+        "from": "janbazan",
+        "to": "sarsabz",
+        "km": 2.2
+      },
+      {
+        "from": "meydan-e-horr",
+        "to": "shahid-navab-e-safavi",
+        "km": 2.2
+      },
+      {
+        "from": "sabalan",
+        "to": "shahid-madani",
+        "km": 2.8
+      },
+      {
+        "from": "shademan",
+        "to": "shahid-navab-e-safavi",
+        "km": 3
+      },
+      {
+        "from": "shahid-bagheri",
+        "to": "tehranpars",
+        "km": 2.7
+      },
+      {
+        "from": "tarasht",
+        "to": "tehran-sadeghiyeh",
+        "km": 2.4
+      }
+    ]
+  },
+  {
+    "id": "metro-3",
+    "name_fa": "خط ۳",
+    "color": "#67C5F5",
+    "stations": [
+      "azadegan",
+      "nemat-abad",
+      "abdol-abad",
+      "shahrak-e-shariaty",
+      "zamzam",
+      "javadiyeh",
+      "rahahan",
+      "mahdiyeh",
+      "moniriyeh",
+      "teatr-e-shahr",
+      "meydan-e-hazrat-vali-asr",
+      "meydan-e-jahad",
+      "mirza-ye-shirazi",
+      "shahid-beheshti",
+      "sohrevardi",
+      "shahid-ghodousi",
+      "shahid-sayyad-shirazi",
+      "khajeh-abdollah-e-ansari",
+      "shahid-zeynoddin",
+      "meydan-e-heravi",
+      "hossein-abad",
+      "nobonyad",
+      "aghdasiyeh",
+      "shahid-mahallati",
+      "qa-em"
+    ],
+    "branch_stations": [],
+    "segments": [
+      {
+        "from": "abdol-abad",
+        "to": "nemat-abad",
+        "km": 2.6
+      },
+      {
+        "from": "abdol-abad",
+        "to": "shahrak-e-shariaty",
+        "km": 2.4
+      },
+      {
+        "from": "aghdasiyeh",
+        "to": "nobonyad",
+        "km": 2.5
+      },
+      {
+        "from": "aghdasiyeh",
+        "to": "shahid-mahallati",
+        "km": 3.7
+      },
+      {
+        "from": "azadegan",
+        "to": "nemat-abad",
+        "km": 2.6
+      },
+      {
+        "from": "hossein-abad",
+        "to": "meydan-e-heravi",
+        "km": 2.2
+      },
+      {
+        "from": "hossein-abad",
+        "to": "nobonyad",
+        "km": 2.6
+      },
+      {
+        "from": "javadiyeh",
+        "to": "rahahan",
+        "km": 2.2
+      },
+      {
+        "from": "javadiyeh",
+        "to": "zamzam",
+        "km": 2.9
+      },
+      {
+        "from": "khajeh-abdollah-e-ansari",
+        "to": "shahid-sayyad-shirazi",
+        "km": 2.3
+      },
+      {
+        "from": "khajeh-abdollah-e-ansari",
+        "to": "shahid-zeynoddin",
+        "km": 3.3
+      },
+      {
+        "from": "mahdiyeh",
+        "to": "moniriyeh",
+        "km": 2.9
+      },
+      {
+        "from": "mahdiyeh",
+        "to": "rahahan",
+        "km": 2.2
+      },
+      {
+        "from": "meydan-e-hazrat-vali-asr",
+        "to": "meydan-e-jahad",
+        "km": 2.2
+      },
+      {
+        "from": "meydan-e-hazrat-vali-asr",
+        "to": "teatr-e-shahr",
+        "km": 2.5
+      },
+      {
+        "from": "meydan-e-heravi",
+        "to": "shahid-zeynoddin",
+        "km": 2.8
+      },
+      {
+        "from": "meydan-e-jahad",
+        "to": "mirza-ye-shirazi",
+        "km": 2.5
+      },
+      {
+        "from": "mirza-ye-shirazi",
+        "to": "shahid-beheshti",
+        "km": 2.2
+      },
+      {
+        "from": "moniriyeh",
+        "to": "teatr-e-shahr",
+        "km": 3.8
+      },
+      {
+        "from": "qa-em",
+        "to": "shahid-mahallati",
+        "km": 2.5
+      },
+      {
+        "from": "shahid-beheshti",
+        "to": "sohrevardi",
+        "km": 2.1
+      },
+      {
+        "from": "shahid-ghodousi",
+        "to": "shahid-sayyad-shirazi",
+        "km": 2.7
+      },
+      {
+        "from": "shahid-ghodousi",
+        "to": "sohrevardi",
+        "km": 1.9
+      },
+      {
+        "from": "shahrak-e-shariaty",
+        "to": "zamzam",
+        "km": 2.3
+      }
+    ]
+  },
+  {
+    "id": "metro-4",
+    "name_fa": "خط ۴",
+    "color": "#F8E100",
+    "stations": [
+      "allameh-jafari",
+      "eram-e-sabz",
+      "shahrak-e-ekbatan",
+      "bimeh",
+      "meydan-e-azadi",
+      "ostad-mo-in",
+      "doctor-habibollah",
+      "shademan",
+      "towhid",
+      "meydan-e-enghelab-e-eslami",
+      "teatr-e-shahr",
+      "ferdowsi",
+      "darvazeh-dolat",
+      "darvazeh-shemiran",
+      "meydan-e-shohada",
+      "ebn-e-sina",
+      "piroozi",
+      "nabard",
+      "nirou-havaei",
+      "shahid-kolahdooz"
+    ],
+    "branch_stations": [
+      "mehrabad-airport-terminal-1-2",
+      "mehrabad-airport-terminal-4-6"
+    ],
+    "segments": [
+      {
+        "from": "allameh-jafari",
+        "to": "eram-e-sabz",
+        "km": 2.9
+      },
+      {
+        "from": "bimeh",
+        "to": "mehrabad-airport-terminal-1-2",
+        "km": 1.7
+      },
+      {
+        "from": "bimeh",
+        "to": "meydan-e-azadi",
+        "km": 2.5
+      },
+      {
+        "from": "bimeh",
+        "to": "shahrak-e-ekbatan",
+        "km": 2.6
+      },
+      {
+        "from": "darvazeh-dolat",
+        "to": "darvazeh-shemiran",
+        "km": 2.4
+      },
+      {
+        "from": "darvazeh-dolat",
+        "to": "ferdowsi",
+        "km": 1.9
+      },
+      {
+        "from": "darvazeh-shemiran",
+        "to": "meydan-e-shohada",
+        "km": 2.6
+      },
+      {
+        "from": "doctor-habibollah",
+        "to": "ostad-mo-in",
+        "km": 2.3
+      },
+      {
+        "from": "doctor-habibollah",
+        "to": "shademan",
+        "km": 1.9
+      },
+      {
+        "from": "ebn-e-sina",
+        "to": "meydan-e-shohada",
+        "km": 2
+      },
+      {
+        "from": "ebn-e-sina",
+        "to": "piroozi",
+        "km": 2.3
+      },
+      {
+        "from": "eram-e-sabz",
+        "to": "shahrak-e-ekbatan",
+        "km": 2.8
+      },
+      {
+        "from": "ferdowsi",
+        "to": "teatr-e-shahr",
+        "km": 2.5
+      },
+      {
+        "from": "mehrabad-airport-terminal-1-2",
+        "to": "mehrabad-airport-terminal-4-6",
+        "km": 2.3
+      },
+      {
+        "from": "meydan-e-azadi",
+        "to": "ostad-mo-in",
+        "km": 2.3
+      },
+      {
+        "from": "meydan-e-enghelab-e-eslami",
+        "to": "teatr-e-shahr",
+        "km": 2.7
+      },
+      {
+        "from": "meydan-e-enghelab-e-eslami",
+        "to": "towhid",
+        "km": 2.3
+      },
+      {
+        "from": "nabard",
+        "to": "nirou-havaei",
+        "km": 2.3
+      },
+      {
+        "from": "nabard",
+        "to": "piroozi",
+        "km": 2.1
+      },
+      {
+        "from": "nirou-havaei",
+        "to": "shahid-kolahdooz",
+        "km": 2.5
+      },
+      {
+        "from": "shademan",
+        "to": "towhid",
+        "km": 2.7
+      }
+    ]
+  },
+  {
+    "id": "metro-5",
+    "name_fa": "خط ۵",
+    "color": "#007E46",
+    "stations": [
+      "tehran-sadeghiyeh",
+      "eram-e-sabz",
+      "varzeshgah-e-azadi",
+      "chitgar",
+      "iran-khodro",
+      "vardavard",
+      "garmdareh",
+      "atmosphere",
+      "karaj",
+      "mohammadshahr",
+      "golshahr",
+      "shahid-sepahbod-qasem-soleimani"
+    ],
+    "branch_stations": [],
+    "segments": [
+      {
+        "from": "atmosphere",
+        "to": "garmdareh",
+        "km": 5.4
+      },
+      {
+        "from": "atmosphere",
+        "to": "karaj",
+        "km": 6.5
+      },
+      {
+        "from": "chitgar",
+        "to": "iran-khodro",
+        "km": 6.2
+      },
+      {
+        "from": "chitgar",
+        "to": "varzeshgah-e-azadi",
+        "km": 5.4
+      },
+      {
+        "from": "eram-e-sabz",
+        "to": "tehran-sadeghiyeh",
+        "km": 4.2
+      },
+      {
+        "from": "eram-e-sabz",
+        "to": "varzeshgah-e-azadi",
+        "km": 3
+      },
+      {
+        "from": "garmdareh",
+        "to": "vardavard",
+        "km": 8.5
+      },
+      {
+        "from": "golshahr",
+        "to": "mohammadshahr",
+        "km": 5.6
+      },
+      {
+        "from": "golshahr",
+        "to": "shahid-sepahbod-qasem-soleimani",
+        "km": 29.8
+      },
+      {
+        "from": "iran-khodro",
+        "to": "vardavard",
+        "km": 6.6
+      },
+      {
+        "from": "karaj",
+        "to": "mohammadshahr",
+        "km": 5.6
+      }
+    ]
+  },
+  {
+    "id": "metro-6",
+    "name_fa": "خط ۶",
+    "color": "#EF639F",
+    "stations": [
+      "haram-e-hazrat-e-abdol-azim",
+      "meydan-e-hazrat-e-abdol-azim",
+      "ebn-e-babviyeh",
+      "cheshmeh-ali",
+      "shohada-ye-dowlat-abad",
+      "kiyan-shahr",
+      "be-sat",
+      "shahid-rezaei",
+      "meydan-e-khorasan",
+      "shohada-ye-hefdah-e-shahrivar",
+      "amirkabir",
+      "meydan-e-shohada",
+      "imam-hossein",
+      "sarbaz",
+      "bahar-shiraz-khanevadeh-hospital",
+      "shohada-ye-haftom-e-tir",
+      "maryam-e-moghaddas",
+      "meydan-e-hazrat-vali-asr",
+      "bustan-e-laleh",
+      "karagar",
+      "daneshgah-e-tarbiat-modarres",
+      "shahrak-e-azmayesh",
+      "marzdaran",
+      "yadegar-e-imam",
+      "shahid-ashrafi-esfahani",
+      "shahid-sattari",
+      "ayatollah-kashani",
+      "shahr-e-ziba",
+      "shahran",
+      "shohada-ye-kan",
+      "kouhsar"
+    ],
+    "branch_stations": [],
+    "segments": [
+      {
+        "from": "amirkabir",
+        "to": "meydan-e-shohada",
+        "km": 2.1
+      },
+      {
+        "from": "amirkabir",
+        "to": "shohada-ye-hefdah-e-shahrivar",
+        "km": 2.9
+      },
+      {
+        "from": "ayatollah-kashani",
+        "to": "shahid-sattari",
+        "km": 3
+      },
+      {
+        "from": "ayatollah-kashani",
+        "to": "shahr-e-ziba",
+        "km": 2.1
+      },
+      {
+        "from": "bahar-shiraz-khanevadeh-hospital",
+        "to": "sarbaz",
+        "km": 2.3
+      },
+      {
+        "from": "bahar-shiraz-khanevadeh-hospital",
+        "to": "shohada-ye-haftom-e-tir",
+        "km": 1.9
+      },
+      {
+        "from": "be-sat",
+        "to": "kiyan-shahr",
+        "km": 2.7
+      },
+      {
+        "from": "be-sat",
+        "to": "shahid-rezaei",
+        "km": 2.1
+      },
+      {
+        "from": "bustan-e-laleh",
+        "to": "karagar",
+        "km": 2
+      },
+      {
+        "from": "bustan-e-laleh",
+        "to": "meydan-e-hazrat-vali-asr",
+        "km": 3
+      },
+      {
+        "from": "cheshmeh-ali",
+        "to": "ebn-e-babviyeh",
+        "km": 2.3
+      },
+      {
+        "from": "cheshmeh-ali",
+        "to": "shohada-ye-dowlat-abad",
+        "km": 2.7
+      },
+      {
+        "from": "daneshgah-e-tarbiat-modarres",
+        "to": "karagar",
+        "km": 2.6
+      },
+      {
+        "from": "daneshgah-e-tarbiat-modarres",
+        "to": "shahrak-e-azmayesh",
+        "km": 2.5
+      },
+      {
+        "from": "ebn-e-babviyeh",
+        "to": "meydan-e-hazrat-e-abdol-azim",
+        "km": 2.6
+      },
+      {
+        "from": "haram-e-hazrat-e-abdol-azim",
+        "to": "meydan-e-hazrat-e-abdol-azim",
+        "km": 1.4
+      },
+      {
+        "from": "imam-hossein",
+        "to": "meydan-e-shohada",
+        "km": 2.6
+      },
+      {
+        "from": "imam-hossein",
+        "to": "sarbaz",
+        "km": 2
+      },
+      {
+        "from": "kiyan-shahr",
+        "to": "shohada-ye-dowlat-abad",
+        "km": 3.6
+      },
+      {
+        "from": "kouhsar",
+        "to": "shohada-ye-kan",
+        "km": 2.2
+      },
+      {
+        "from": "maryam-e-moghaddas",
+        "to": "meydan-e-hazrat-vali-asr",
+        "km": 1.9
+      },
+      {
+        "from": "maryam-e-moghaddas",
+        "to": "shohada-ye-haftom-e-tir",
+        "km": 2.3
+      },
+      {
+        "from": "marzdaran",
+        "to": "shahrak-e-azmayesh",
+        "km": 2.4
+      },
+      {
+        "from": "marzdaran",
+        "to": "yadegar-e-imam",
+        "km": 2.5
+      },
+      {
+        "from": "meydan-e-khorasan",
+        "to": "shahid-rezaei",
+        "km": 2.6
+      },
+      {
+        "from": "meydan-e-khorasan",
+        "to": "shohada-ye-hefdah-e-shahrivar",
+        "km": 1.6
+      },
+      {
+        "from": "shahid-ashrafi-esfahani",
+        "to": "shahid-sattari",
+        "km": 2.4
+      },
+      {
+        "from": "shahid-ashrafi-esfahani",
+        "to": "yadegar-e-imam",
+        "km": 2.6
+      },
+      {
+        "from": "shahr-e-ziba",
+        "to": "shahran",
+        "km": 2.4
+      },
+      {
+        "from": "shahran",
+        "to": "shohada-ye-kan",
+        "km": 2.4
+      }
+    ]
+  },
+  {
+    "id": "metro-7",
+    "name_fa": "خط ۷",
+    "color": "#7F0B74",
+    "stations": [
+      "varzeshgah-e-takhti",
+      "basij",
+      "ahang",
+      "chehel-tan-e-doulab",
+      "shohada-ye-hefdah-e-shahrivar",
+      "meydan-e-giyam",
+      "mowlavi",
+      "meydan-e-mohammadiyeh",
+      "mahdiyeh",
+      "helal-ahmar",
+      "beryanak",
+      "komeyl",
+      "roudaki",
+      "shahid-navab-e-safavi",
+      "towhid",
+      "modafean-e-salamat",
+      "daneshgah-e-tarbiat-modarres",
+      "boostan-e-goftegou",
+      "milad-tower",
+      "meydan-e-san-at",
+      "shahid-dadman",
+      "meydan-e-ketab"
+    ],
+    "branch_stations": [],
+    "segments": [
+      {
+        "from": "ahang",
+        "to": "basij",
+        "km": 2.9
+      },
+      {
+        "from": "ahang",
+        "to": "chehel-tan-e-doulab",
+        "km": 2.3
+      },
+      {
+        "from": "basij",
+        "to": "varzeshgah-e-takhti",
+        "km": 3
+      },
+      {
+        "from": "beryanak",
+        "to": "helal-ahmar",
+        "km": 2.1
+      },
+      {
+        "from": "beryanak",
+        "to": "komeyl",
+        "km": 2.1
+      },
+      {
+        "from": "boostan-e-goftegou",
+        "to": "daneshgah-e-tarbiat-modarres",
+        "km": 2.2
+      },
+      {
+        "from": "boostan-e-goftegou",
+        "to": "milad-tower",
+        "km": 3.1
+      },
+      {
+        "from": "chehel-tan-e-doulab",
+        "to": "shohada-ye-hefdah-e-shahrivar",
+        "km": 2.9
+      },
+      {
+        "from": "daneshgah-e-tarbiat-modarres",
+        "to": "modafean-e-salamat",
+        "km": 3.4
+      },
+      {
+        "from": "helal-ahmar",
+        "to": "mahdiyeh",
+        "km": 2.3
+      },
+      {
+        "from": "komeyl",
+        "to": "roudaki",
+        "km": 2
+      },
+      {
+        "from": "mahdiyeh",
+        "to": "meydan-e-mohammadiyeh",
+        "km": 2.9
+      },
+      {
+        "from": "meydan-e-giyam",
+        "to": "mowlavi",
+        "km": 3.4
+      },
+      {
+        "from": "meydan-e-giyam",
+        "to": "shohada-ye-hefdah-e-shahrivar",
+        "km": 2
+      },
+      {
+        "from": "meydan-e-ketab",
+        "to": "shahid-dadman",
+        "km": 2.8
+      },
+      {
+        "from": "meydan-e-mohammadiyeh",
+        "to": "mowlavi",
+        "km": 1.1
+      },
+      {
+        "from": "meydan-e-san-at",
+        "to": "milad-tower",
+        "km": 2.6
+      },
+      {
+        "from": "meydan-e-san-at",
+        "to": "shahid-dadman",
+        "km": 2.7
+      },
+      {
+        "from": "modafean-e-salamat",
+        "to": "towhid",
+        "km": 1.9
+      },
+      {
+        "from": "roudaki",
+        "to": "shahid-navab-e-safavi",
+        "km": 2
+      },
+      {
+        "from": "shahid-navab-e-safavi",
+        "to": "towhid",
+        "km": 1.9
+      }
+    ]
+  }
+]
